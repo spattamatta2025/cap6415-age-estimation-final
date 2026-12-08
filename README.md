@@ -9,7 +9,7 @@ Because the features were selected using these same images, that number is optim
 
 **Final submission (December 8):** predictions for all 96 test images (48 public + 48 private) in [`submission_FINAL.csv`](submission_FINAL.csv); public leaderboard 5.47; private score to be added after the competition closes. Details in §3, "Final submission".
 
-Author: Naga Sricharan Pattamatta · Florida Atlantic University · CAP6415, Fall 2026
+Author: Sahiti Pattamatta · Florida Atlantic University · CAP6415, Fall 2026
 
 ---
 
