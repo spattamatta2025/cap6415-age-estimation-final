@@ -1,0 +1,7 @@
+5-fold CV x4 repeats: RMSE 4.126 +/- 0.082
+RMSE by age range:
+    0- 20: n= 77  RMSE 2.08  bias +0.49
+   20- 45: n= 97  RMSE 2.83  bias -0.19
+   45- 65: n= 99  RMSE 3.89  bias -0.02
+   65- 85: n= 70  RMSE 5.30  bias +2.05
+   85-120: n= 81  RMSE 5.26  bias -2.42
